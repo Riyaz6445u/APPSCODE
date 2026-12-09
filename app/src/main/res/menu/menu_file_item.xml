@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/item_copy_to"
+        android:title="@string/action_copy_item" />
+    <item
+        android:id="@+id/item_move_to"
+        android:title="@string/action_move_item" />
+    <item
+        android:id="@+id/item_favorite"
+        android:title="@string/action_add_favorite" />
+    <item
+        android:id="@+id/item_rename"
+        android:title="@string/action_rename" />
+    <item
+        android:id="@+id/item_delete"
+        android:title="@string/action_delete" />
+    <item
+        android:id="@+id/item_info"
+        android:title="@string/action_file_info" />
+</menu>

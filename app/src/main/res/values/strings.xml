@@ -1,0 +1,331 @@
+<resources>
+    <string name="app_name">TextPad</string>
+    <string name="app_tagline">Simple • Powerful • Fast</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_files">Files</string>
+    <string name="nav_recent">Recent</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Browser & Summary Cards -->
+    <string name="card_internal_storage">Internal Storage</string>
+    <string name="card_sd_card">SD Card</string>
+    <string name="card_recent_files">Recent Files</string>
+    <string name="card_favorites">Favorites</string>
+    <string name="count_files_format">%1$d files</string>
+    <string name="count_items_format">%1$d items</string>
+    <string name="sd_card_not_available">SD Card not available</string>
+    <string name="sd_card_tap_to_grant">Tap to grant access</string>
+    <string name="sd_card_stats_format">%1$s used • %2$s free • %3$s total</string>
+    <string name="sd_card_badge_active">Active</string>
+    <string name="sd_card_badge_grant">Grant Access</string>
+    <string name="sd_card_badge_readonly">Read-Only</string>
+    <string name="sd_card_badge_ready">Mounted</string>
+    <string name="sd_card_badge_unavailable">Unavailable</string>
+
+    <string name="action_search">Search</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_theme">Theme</string>
+    <string name="action_open_file_saf">Open File</string>
+    <string name="action_new_file">New Text File</string>
+    <string name="action_new_folder">New Folder</string>
+    <string name="action_up_folder">Parent Folder</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_copy_item">Copy</string>
+    <string name="action_move_item">Move</string>
+    <string name="action_paste_here">Paste</string>
+    <string name="clipboard_copy_label">Copy: %1$s</string>
+    <string name="clipboard_move_label">Move: %1$s</string>
+    <string name="clipboard_hint">Open destination folder and tap Paste</string>
+    <string name="action_file_info">File Info</string>
+    <string name="action_add_favorite">Add to Favorites</string>
+    <string name="action_remove_favorite">Remove Favorite</string>
+    <string name="action_clear_recent">Clear Recent</string>
+    <string name="action_grant_storage">Allow Internal Storage</string>
+
+    <string name="permission_title">Internal Storage Access</string>
+    <string name="permission_subtitle">Allow TextPad to browse, open, and edit text files in your device\'s internal storage.</string>
+    <string name="permission_button">Grant Storage Permission</string>
+    <string name="sd_card_permission_title">SD Card Access</string>
+    <string name="sd_card_permission_subtitle">Allow TextPad via Android Storage Access Framework to browse, edit, copy, compress, and manage files on your SD Card.</string>
+    <string name="sd_card_permission_button">Grant SD Card Access</string>
+
+    <string name="hint_search_files">Search files &amp; folders (Internal &amp; SD)…</string>
+    <string name="empty_folder_title">This folder is empty</string>
+    <string name="empty_folder_subtitle">Tap + to create a new text file or folder in this location.</string>
+    <string name="empty_search_title">No matching files</string>
+    <string name="empty_search_subtitle">Try a different search query or clear the filter.</string>
+    <string name="empty_recent_title">No recent files yet</string>
+    <string name="empty_recent_subtitle">Files you open or edit will appear here for quick access.</string>
+    <string name="empty_favorites_title">No favorite files yet</string>
+    <string name="empty_favorites_subtitle">Tap the menu on any file or folder to pin it to Favorites.</string>
+
+    <string name="root_internal_storage">Internal Storage</string>
+
+    <string name="sort_title">Sort Files</string>
+    <string name="sort_name_asc">Name (A → Z)</string>
+    <string name="sort_name_desc">Name (Z → A)</string>
+    <string name="sort_date_desc">Date Modified (Newest)</string>
+    <string name="sort_date_asc">Date Modified (Oldest)</string>
+    <string name="sort_size_desc">Size (Largest)</string>
+    <string name="sort_size_asc">Size (Smallest)</string>
+
+    <string name="theme_title">Appearance</string>
+    <string name="theme_system">Auto</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_editor">Editor</string>
+    <string name="settings_auto_save">Auto Save</string>
+    <string name="settings_auto_save_desc">Automatically save changes when leaving editor</string>
+    <string name="settings_backup_before_save">Backup Before Save</string>
+    <string name="settings_backup_desc">Create a .bak copy before overwriting local files</string>
+    <string name="settings_show_hidden_files">Show Hidden Files</string>
+    <string name="settings_language_support">Language Support</string>
+    <string name="settings_auto_detect">Auto Detect</string>
+
+    <string name="dialog_new_file_title">New Text File</string>
+    <string name="dialog_new_file_hint">File name (e.g. script.py, config.json)</string>
+    <string name="dialog_new_folder_title">New Folder</string>
+    <string name="dialog_new_folder_hint">Folder name</string>
+    <string name="dialog_rename_title">Rename</string>
+    <string name="dialog_rename_hint">New name</string>
+    <string name="dialog_delete_title">Delete File</string>
+    <string name="dialog_delete_message">Permanently delete \"%1$s\"?</string>
+    <string name="dialog_delete_folder_message">Delete folder \"%1$s\" and its contents?</string>
+
+    <string name="btn_create">Create</string>
+    <string name="btn_rename">Rename</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_discard">Discard</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Editor -->
+    <string name="editor_untitled">Untitled.txt</string>
+    <string name="editor_back">Back</string>
+    <string name="editor_home">Home</string>
+    <string name="editor_new_tab">New Tab</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_save">Save</string>
+    <string name="editor_save_as">Save As…</string>
+    <string name="editor_toggle_edit">Toggle Edit / Read-Only</string>
+    <string name="editor_find_replace">Find &amp; Replace</string>
+    <string name="editor_find">Find</string>
+    <string name="editor_replace">Replace</string>
+    <string name="editor_word_wrap">Word Wrap</string>
+    <string name="editor_auto_indent">Auto Indent</string>
+    <string name="editor_line_numbers">Show Line Numbers</string>
+    <string name="editor_font_size">Font Size</string>
+    <string name="editor_select_all">Select All</string>
+    <string name="editor_copy">Copy</string>
+    <string name="editor_copy_all">Copy All</string>
+    <string name="editor_cut">Cut</string>
+    <string name="editor_paste">Paste</string>
+    <string name="editor_reload">Reload File</string>
+    <string name="editor_indent_label">Indent: 4</string>
+    <string name="editor_indent_title">Indent Size</string>
+    <string name="editor_language_plain">Plain Text ▾</string>
+
+    <string name="viewer_title">File Viewer</string>
+    <string name="viewer_open_in_editor">Open in Text Editor</string>
+    <string name="viewer_save_to_folder">Save to Folder…</string>
+    <string name="viewer_open_with">Open With App</string>
+    <string name="viewer_page_format">Page %1$d / %2$d</string>
+    <string name="viewer_zoom_in">Zoom in</string>
+    <string name="viewer_zoom_out">Zoom out</string>
+    <string name="viewer_play_pause">Play or pause</string>
+    <string name="viewer_binary_preview">File Preview (Hex / Text)</string>
+    <string name="viewer_load_error">Unable to open file in viewer.</string>
+
+    <string name="mode_read_only">Read-Only</string>
+    <string name="mode_editing">Editing</string>
+    <string name="status_cursor">Ln %1$d, Col %2$d</string>
+
+    <string name="find_hint">Find</string>
+    <string name="replace_hint">Rep</string>
+    <string name="find_prev">PREV</string>
+    <string name="find_next">NEXT</string>
+    <string name="find_case_sensitive">Match Case</string>
+    <string name="find_whole_word">Whole Word</string>
+    <string name="find_regex">Regular Expression</string>
+    <string name="btn_replace">REP</string>
+    <string name="btn_replace_all">ALL</string>
+    <string name="close_find">Close</string>
+    <string name="find_expand_collapse">Expand or collapse replace</string>
+    <string name="find_history">Recent searches</string>
+    <string name="replace_history">Recent replacements</string>
+    <string name="find_clear_field">Clear</string>
+    <string name="find_no_recent">No recent entries</string>
+
+    <string name="unsaved_dialog_title">Unsaved Changes</string>
+    <string name="unsaved_dialog_message">\"%1$s\" has unsaved changes. Save before closing?</string>
+
+    <string name="large_file_banner">Large file (%1$s) opened in fast Read-Only Viewer.</string>
+    <string name="large_file_switch_edit">Edit Anyway</string>
+    <string name="binary_file_title">Binary or Unsupported File</string>
+    <string name="binary_file_subtitle">\"%1$s\" appears to be a binary or non-text file and cannot be opened as editable text.</string>
+
+    <string name="msg_file_saved">Saved %1$s</string>
+    <string name="msg_save_failed">Unable to save file: %1$s</string>
+    <string name="msg_open_failed">Unable to open file: %1$s</string>
+    <string name="msg_operation_failed">Operation failed: %1$s</string>
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="msg_read_only_enabled">Switched to Read-Only mode</string>
+    <string name="msg_edit_enabled">Switched to Edit mode</string>
+    <string name="msg_replaced_count">Replaced %1$d occurrence(s)</string>
+    <string name="msg_no_matches">No matches found</string>
+    <string name="msg_invalid_name">Please enter a valid file or folder name</string>
+    <string name="msg_added_favorite">Added to Favorites</string>
+    <string name="msg_removed_favorite">Removed from Favorites</string>
+
+    <string name="info_name">Name</string>
+    <string name="info_type">Type</string>
+    <string name="info_location">Location</string>
+    <string name="info_size">Size</string>
+    <string name="info_created">Created</string>
+    <string name="info_modified">Modified</string>
+    <string name="info_encoding">Encoding</string>
+    <string name="info_language">Syntax</string>
+    <string name="info_lines">Lines</string>
+    <string name="info_characters">Characters</string>
+    <string name="info_mime">MIME Type</string>
+    <string name="info_access">Access</string>
+    <string name="access_read_write">Read &amp; Write</string>
+    <string name="access_read_only">Read-Only</string>
+
+    <!-- Long-Press Context Actions & Multi-Select -->
+    <string name="action_open">Open</string>
+    <string name="action_open_with">Open With</string>
+    <string name="action_share">Share</string>
+    <string name="action_compress_zip">Compress to ZIP</string>
+    <string name="action_extract_here">Extract Here</string>
+    <string name="action_extract_to">Extract To…</string>
+    <string name="action_properties">Properties / Details</string>
+    <string name="action_select_multiple">Select Multiple</string>
+    <string name="action_select_all">Select All</string>
+    <string name="selected_count_format">%1$d selected</string>
+
+    <!-- Open With Sheet -->
+    <string name="open_with_title">Open With</string>
+    <string name="open_with_system_chooser">System Chooser (Just Once / Always)</string>
+    <string name="open_with_no_apps">No compatible app detected on this device for this file type.</string>
+    <string name="open_with_try_any">Browse Other Apps</string>
+
+    <!-- Archive Compression & Extraction -->
+    <string name="action_compress_archive">Compress</string>
+    <string name="dialog_compress_title">Create Archive</string>
+    <string name="dialog_compress_name_hint">Archive name (e.g. backup.zip)</string>
+    <string name="compress_format_label">Select Type</string>
+    <string name="format_zip">ZIP</string>
+    <string name="format_7z">7Z</string>
+    <string name="format_tar">TAR</string>
+    <string name="format_tar_gz">TAR.GZ</string>
+    <string name="format_tar_xz">TAR.XZ</string>
+    <string name="format_tar_lz4">TAR.LZ4</string>
+    <string name="format_tar_bz2">TAR.BZ2</string>
+    <string name="format_tar_zstd">TAR.ZSTD</string>
+    <string name="compress_level_label">Compression Level</string>
+    <string name="compress_level_normal">Normal</string>
+    <string name="compress_level_fastest">Fastest</string>
+    <string name="compress_level_fast">Fast</string>
+    <string name="compress_level_maximum">Maximum</string>
+    <string name="compress_level_ultra">Ultra</string>
+    <string name="compress_destination_label">Destination Folder</string>
+    <string name="btn_change_destination">Change</string>
+    <string name="compress_password_toggle">Password Protect (ZIP / 7Z AES-256)</string>
+    <string name="compress_password_zip_only_note">Uses standard AES-256 encryption (supported for ZIP and 7Z).</string>
+    <string name="compress_password_unsupported_note">Selected format does not support standard password encryption. Choose ZIP or 7Z to protect with a password.</string>
+    <string name="compress_delete_sources_checkbox">Delete source files after compression</string>
+    <string name="compress_delete_confirm_title">Delete Original Files?</string>
+    <string name="compress_delete_confirm_message">Original files will be deleted ONLY after the archive is created and verified intact. Continue?</string>
+    <string name="archive_verifying_integrity">Verifying archive integrity…</string>
+    <string name="archive_deleting_sources">Deleting source files…</string>
+    <string name="hint_enter_password">Enter password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="error_password_empty">Please enter a password.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="btn_compress">Compress</string>
+    <string name="btn_extract">Extract</string>
+    <string name="archive_progress_compressing">Creating Archive…</string>
+    <string name="archive_progress_extracting">Extracting Archive…</string>
+    <string name="folder_picker_title">Select Destination Folder</string>
+    <string name="btn_extract_here_dest">Extract Here</string>
+    <string name="archive_inspect_title">Archive Manager</string>
+    <string name="archive_entries_summary">%1$d items  •  %2$s uncompressed</string>
+
+    <!-- Background Copy / Move Transfer -->
+    <string name="transfer_title_copy">Copying Files</string>
+    <string name="transfer_title_move">Moving Files</string>
+    <string name="transfer_status_preparing">Calculating size and free space…</string>
+    <string name="transfer_status_cancelling">Cancelling and cleaning up…</string>
+    <string name="transfer_btn_hide">Hide</string>
+    <string name="transfer_banner_subtitle">%1$d%%  •  %2$s  •  Tap to open</string>
+    <string name="transfer_notification_channel_name">File Operations</string>
+    <string name="transfer_notification_channel_desc">Shows live progress for background copy and move operations</string>
+    <string name="transfer_counts_format">%1$d / %2$d files  •  %3$d remaining</string>
+    <string name="transfer_bytes_format">%1$s / %2$s</string>
+    <string name="transfer_speed_eta_format">%1$s/s  •  %2$s left</string>
+
+    <!-- Extract Destination Screen -->
+    <string name="extract_destination_title">Extract Destination</string>
+    <string name="extract_opt_here">Extract Here</string>
+    <string name="extract_opt_here_desc">Extract directly into the current folder</string>
+    <string name="extract_opt_new_folder">Extract to New Folder</string>
+    <string name="extract_opt_new_folder_desc">Create a new folder and extract inside it</string>
+    <string name="extract_opt_existing_folder">Extract to Existing Folder</string>
+    <string name="extract_opt_existing_folder_desc">Choose an existing subfolder in this folder</string>
+    <string name="extract_opt_custom_location">Choose Custom Location</string>
+    <string name="extract_opt_custom_location_desc">Browse Internal Storage or SD Card to pick any folder</string>
+    <string name="picker_switch_storage">Switch Storage</string>
+    <string name="extract_new_folder_dialog_title">Extract to New Folder</string>
+    <string name="extract_existing_folder_dialog_title">Choose Existing Folder</string>
+    <string name="extract_no_existing_folders">No subfolders found in this directory.</string>
+
+    <!-- Encrypted Archive Prompt & Conflict Dialog -->
+    <string name="extract_password_title">Password Required</string>
+    <string name="extract_password_desc">This archive is password-protected. Enter the password to continue.</string>
+    <string name="error_incorrect_password">Incorrect password. Please try again.</string>
+    <string name="conflict_dialog_title">File Already Exists</string>
+    <string name="conflict_dialog_message">\"%1$s\" already exists in the destination folder.</string>
+    <string name="conflict_apply_all">Apply to all duplicate files</string>
+    <string name="conflict_replace">Replace</string>
+    <string name="conflict_skip">Skip</string>
+    <string name="conflict_rename">Rename</string>
+
+    <!-- APK & XAPK Installer -->
+    <string name="apk_installer_title">Package Installer</string>
+    <string name="xapk_installer_title">XAPK / App Bundle</string>
+    <string name="apk_install_button">Install</string>
+    <string name="apk_system_installer_button">System Installer</string>
+    <string name="apk_extract_bundle_button">Extract Bundle</string>
+    <string name="apk_allow_unknown_title">Allow Unknown Apps</string>
+    <string name="apk_allow_unknown_desc">Enable \"Install unknown apps\" permission for TextPad in Android Settings to install APK and XAPK packages.</string>
+    <string name="apk_allow_permission_button">Allow Permission</string>
+    <string name="apk_version_format">Version %1$s (Code %2$d)</string>
+    <string name="apk_sdk_format">Min SDK %1$s  •  Target SDK %2$s</string>
+    <string name="xapk_bundle_summary">%1$d APK split(s)  •  %2$d OBB expansion(s)</string>
+
+    <!-- Archive Browser & Incoming Share -->
+    <string name="archive_extract_all">Extract All</string>
+    <string name="archive_open_file_password_desc">Enter the password to open or edit this encrypted ZIP file.</string>
+    <string name="archive_read_only_format_note">Opened from archive (read-only format). Use Save As to save a copy.</string>
+    <string name="shared_incoming_title">Shared File</string>
+    <string name="shared_incoming_multiple_title">%1$d Shared Files</string>
+    <string name="shared_action_open_edit">Open &amp; Edit in TextPad</string>
+    <string name="shared_action_open_viewer">Open With App</string>
+    <string name="shared_action_save_to_folder">Save to Folder…</string>
+    <string name="shared_saved_message">Saved %1$s</string>
+    <string name="shared_saved_multiple_message">Saved %1$d file(s) to %2$s</string>
+    <string name="shared_from_textpad_note">Shared note</string>
+    <string name="action_view_properties">View Details</string>
+    <string name="recent_meta_format">%1$s  •  %2$s  •  Opened %3$s</string>
+    <string name="action_remove_recent">Remove from Recent</string>
+    <string name="msg_removed_recent">Removed from Recent</string>
+</resources>

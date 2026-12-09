@@ -1,0 +1,6 @@
+{
+  "name": "TextPad",
+  "description": "Lightweight offline Android text and code editor with MT Manager-style file browsing, SAF support, and syntax highlighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

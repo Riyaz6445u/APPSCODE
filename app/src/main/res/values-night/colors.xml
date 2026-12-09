@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Midnight Indigo & Violet Pro Dark Palette -->
+    <color name="md_primary">#8B5CF6</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#2A2152</color>
+    <color name="md_on_primary_container">#EDE9FE</color>
+
+    <color name="md_secondary">#38BDF8</color>
+    <color name="md_on_secondary">#082F49</color>
+    <color name="md_secondary_container">#172F4B</color>
+    <color name="md_on_secondary_container">#E0F2FE</color>
+
+    <color name="md_background">#0C0B16</color>
+    <color name="md_surface">#141322</color>
+    <color name="md_surface_elevated">#1C1B2E</color>
+    <color name="md_surface_variant">#232138</color>
+    <color name="md_on_surface">#F2F1FA</color>
+    <color name="md_on_surface_variant">#9896B0</color>
+    <color name="md_outline">#2D2B45</color>
+    <color name="md_error">#F87171</color>
+
+    <!-- File Type & Card Accents -->
+    <color name="badge_folder">#8B5CF6</color>
+    <color name="badge_code">#38BDF8</color>
+    <color name="badge_data">#34D399</color>
+    <color name="badge_web">#FB923C</color>
+    <color name="badge_text">#9896B0</color>
+    <color name="badge_unsaved">#FB7185</color>
+    <color name="accent_storage">#3B82F6</color>
+    <color name="accent_recent">#818CF8</color>
+    <color name="accent_favorite">#FBBF24</color>
+
+    <!-- Dark Editor Surface & Syntax Colors -->
+    <color name="editor_bg">#0C0B16</color>
+    <color name="editor_gutter_bg">#121120</color>
+    <color name="editor_gutter_divider">#25233B</color>
+    <color name="editor_line_number">#62607D</color>
+    <color name="editor_line_number_active">#A78BFA</color>
+    <color name="editor_active_line">#18162C</color>
+    <color name="editor_text">#ECEAF8</color>
+    <color name="editor_selection">#4338CA</color>
+    <color name="editor_find_highlight">#524215</color>
+    <color name="editor_find_current">#B45309</color>
+
+    <color name="syntax_keyword">#C084FC</color>
+    <color name="syntax_string">#34D399</color>
+    <color name="syntax_comment">#686A87</color>
+    <color name="syntax_number">#FBBF24</color>
+    <color name="syntax_type">#38BDF8</color>
+    <color name="syntax_tag">#F87171</color>
+    <color name="syntax_attr">#2DD4BF</color>
+    <color name="syntax_operator">#94A3B8</color>
+
+    <!-- Bottom Slide-Up Find & Replace Panel (Dark Mode) -->
+    <color name="find_panel_bg">#181924</color>
+    <color name="find_panel_divider">#2C2E3E</color>
+    <color name="find_panel_handle">#484B61</color>
+    <color name="find_underline_normal">#3E4156</color>
+    <color name="find_underline_active">#3B82F6</color>
+
+    <!-- Draggable Vertical Scrollbar -->
+    <color name="scrollbar_thumb_idle">#709896B0</color>
+    <color name="scrollbar_thumb_active">#8B5CF6</color>
+    <color name="scrollbar_track_active">#248B5CF6</color>
+</resources>

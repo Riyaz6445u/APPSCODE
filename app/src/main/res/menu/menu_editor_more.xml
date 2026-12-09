@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_find"
+        android:title="@string/editor_find" />
+
+    <item
+        android:id="@+id/menu_replace"
+        android:title="@string/editor_replace" />
+
+    <item
+        android:id="@+id/menu_select_all"
+        android:title="@string/editor_select_all" />
+
+    <item
+        android:id="@+id/menu_copy"
+        android:title="@string/editor_copy" />
+
+    <item
+        android:id="@+id/menu_cut"
+        android:title="@string/editor_cut" />
+
+    <item
+        android:id="@+id/menu_paste"
+        android:title="@string/editor_paste" />
+
+    <item
+        android:id="@+id/menu_language"
+        android:title="@string/editor_language_plain" />
+
+    <item
+        android:id="@+id/menu_indent"
+        android:title="@string/editor_indent_label" />
+
+    <item
+        android:id="@+id/menu_word_wrap"
+        android:checkable="true"
+        android:title="@string/editor_word_wrap" />
+
+    <item
+        android:id="@+id/menu_auto_indent"
+        android:checkable="true"
+        android:title="@string/editor_auto_indent" />
+
+    <item
+        android:id="@+id/menu_line_numbers"
+        android:checkable="true"
+        android:title="@string/editor_line_numbers" />
+
+    <item
+        android:id="@+id/menu_font_size"
+        android:title="@string/editor_font_size" />
+
+    <item
+        android:id="@+id/menu_save_as"
+        android:title="@string/editor_save_as" />
+
+    <item
+        android:id="@+id/menu_share"
+        android:title="@string/action_share" />
+
+    <item
+        android:id="@+id/menu_file_info"
+        android:title="@string/action_file_info" />
+
+    <item
+        android:id="@+id/menu_reload"
+        android:title="@string/editor_reload" />
+</menu>
